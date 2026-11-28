@@ -719,6 +719,12 @@ h2::after {
   white-space: nowrap;
 }
 .policy-row-featured .policy-label { color: var(--color-teal); }
+.policy-row h3.policy-label {
+  font-size: 1.15rem;
+  line-height: 1.5;
+  color: var(--color-ink);
+  margin: 0 0 0.8rem;
+}
 .policy-label-icon {
   display: inline-flex;
   align-self: center;
