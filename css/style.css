@@ -719,6 +719,12 @@ h2::after {
   white-space: nowrap;
 }
 .policy-row-featured .policy-label { color: var(--color-teal); }
+.policy-row h3.policy-label {
+  font-size: 1.15rem;
+  line-height: 1.5;
+  color: var(--color-ink);
+  margin: 0 0 0.8rem;
+}
 .policy-label-icon {
   display: inline-flex;
   align-self: center;
@@ -836,6 +842,13 @@ h2::after {
   margin: 2.4rem 0 1rem;
 }
 .blog-year:first-of-type { margin-top: 1.4rem; }
+
+/* スマホでも写真が並んで見えるよう、活動記録は2列にする */
+@media (max-width: 600px) {
+  .blog-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 0.8rem; }
+  .blog-card-title { font-size: 0.8rem; line-height: 1.5; }
+  .blog-card-date { margin-top: 0.5rem; font-size: 0.7rem; }
+}
 
 /* 下層ページ共通 */
 .sub-main { padding-top: 2.5rem; }
