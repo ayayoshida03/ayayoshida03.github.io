@@ -693,3 +693,6 @@ h2::after {
 }
 .footer-links a:hover { color: var(--color-terracotta-light); }
 .footer-note { opacity: 0.7; margin: 0.3rem 0 0; }
+
+/* スプレッドシートのセル内改行（Alt+Enter）をそのまま改行として表示する */
+.multiline { white-space: pre-line; }
