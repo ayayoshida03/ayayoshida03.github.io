@@ -937,3 +937,43 @@ h2::after {
   justify-items: center;
 }
 .insta-grid .instagram-media { margin: 0 !important; }
+
+/* 活動記録ページの最後の導線 */
+.article-cta { padding-top: 0; padding-bottom: 3rem; }
+.article-cta-lead {
+  font-family: var(--font-head);
+  font-weight: 700;
+  color: var(--color-teal);
+  text-align: center;
+  margin: 0;
+}
+
+/* スマホで画面下に固定する、公式LINE・後援会のボタン */
+.cta-bar { display: none; }
+@media (max-width: 800px) {
+  .cta-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 90;
+    display: flex;
+    gap: 8px;
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+    background: rgba(255,255,255,0.96);
+    box-shadow: 0 -6px 20px -10px rgba(51,38,92,0.35);
+  }
+  .cta-bar a {
+    flex: 1;
+    text-align: center;
+    padding: 0.75rem 0.5rem;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: #fff;
+    text-decoration: none;
+  }
+  .cta-bar-line { background: #06c755; }
+  .cta-bar-supporters { background: var(--color-terracotta); }
+  body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
+}
