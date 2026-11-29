@@ -961,3 +961,9 @@ h2::after {
 /* 記事・固定ページの本文の見出しは、ページの題より目立たせない */
 .article-body h2 { font-size: 1.15rem; margin: 2.4rem 0 0.8rem; }
 .article-body h2::after { display: none; }
+
+/* 長い URL や表で、スマホの幅から本文がはみ出さないようにする */
+.article-body { overflow-wrap: anywhere; }
+.article-body table { display: block; max-width: 100%; overflow-x: auto; }
+.article-body iframe, .article-body video { max-width: 100%; }
+.article-pager a, .article-source { overflow-wrap: anywhere; }
