@@ -957,3 +957,7 @@ h2::after {
   .cta-bar-supporters { background: var(--color-terracotta); }
   body { padding-bottom: calc(64px + env(safe-area-inset-bottom)); }
 }
+
+/* 記事・固定ページの本文の見出しは、ページの題より目立たせない */
+.article-body h2 { font-size: 1.15rem; margin: 2.4rem 0 0.8rem; }
+.article-body h2::after { display: none; }
