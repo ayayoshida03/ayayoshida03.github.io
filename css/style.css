@@ -546,7 +546,7 @@ h2::after {
   display: block;
   object-fit: cover;
   object-position: center top;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 3 / 4;
 }
 
 @media (max-width: 800px) {
